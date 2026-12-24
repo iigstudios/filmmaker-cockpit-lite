@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filmmaker Cockpit; Demo Shell</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div>
+    <h1 id="studio-name">Filmmaker Cockpit</h1>
+    <p class="subtitle">The Executive Control Panel for AI filmmakers</p>
+  </div>
+  <div class="topbar-right">
+    <p id="last-refreshed" class="refreshed">Last refreshed: reading snapshots…</p>
+    <button id="archive-toggle" type="button">Archive view</button>
+  </div>
+</header>
+
+<main id="main-view">
+  <section id="headline" class="headline" aria-label="Headline stats"></section>
+
+  <section class="strip-wrap" aria-label="Waiting on you">
+    <h2>Waiting on you <span id="strip-count" class="count-pill"></span></h2>
+    <ul id="approvals-strip" class="strip"></ul>
+    <p id="strip-empty" class="empty" hidden>Nothing is waiting on you. You are genuinely unblocked.</p>
+  </section>
+
+  <section aria-label="Systems">
+    <h2>Systems</h2>
+    <div id="cards" class="cards"></div>
+  </section>
+
+  <section class="northstar" aria-label="My North Star">
+    <h2>My North Star</h2>
+    <div id="north-star"></div>
+  </section>
+</main>
+
+<main id="archive-view" hidden>
+  <section aria-label="Archive">
+    <h2>Archive</h2>
+    <p class="empty">Everything you have checked off or cleared, newest state last. Nothing here is deleted; restore anything with one tap.</p>
+    <ul id="archive-list" class="strip"></ul>
+    <p id="archive-empty" class="empty" hidden>Nothing archived yet. Check an item off and it will land here.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Demo shell with placeholder data for a fictional studio. Every name and number on this page is invented. See <code>../snapshot-contract.md</code> for the shape this page renders.</p>
+</footer>
+
+<script src="snapshots.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
